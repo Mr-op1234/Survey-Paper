@@ -1,0 +1,51 @@
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+
+\begin{document}
+
+\title{Paraphrase Robustness in Large Language Models: A Survey of Sensitivity, Evaluation and Mitigation}
+\titlerunning{Paraphrase Robustness in LLMs: A Survey}
+
+\author{Unman Chaudhuri}
+\authorrunning{U. Chaudhuri}
+\institute{Department of Computer Science and Engineering,\\
+Institute of Engineering \& Management, Kolkata, India\\
+\email{unman2017@gmail.com}}
+
+\maketitle
+
+\begin{abstract}
+TODO (150--250 words): problem, scope, what the survey covers, main findings, open problems.
+\keywords{Paraphrase robustness \and Large language models \and Computational linguistics \and Prompt sensitivity \and Consistency evaluation.}
+\end{abstract}
+
+\section{Introduction}
+% Why paraphrase robustness matters; embedding-era background (Debnath & Mondal 2025);
+% contributions list; paper organisation.
+
+\section{Background and Taxonomy}
+% Paraphrase typology (Vila 2014; Wahle 2024); earlier surveys (Zhou & Bhat 2021);
+% taxonomy of perturbations (lexical, syntactic, format, instruction); how this survey differs.
+
+\section{Failure Modes of LLMs under Paraphrasing}
+\subsection{Prompt and Instruction Sensitivity}
+\subsection{Stance and Opinion Instability}
+\subsection{Domain-Specific NLI and QA}
+\subsection{Uncertainty and LLM-as-a-Judge}
+
+\section{Evaluation Benchmarks and Stability Metrics}
+% Accuracy spread, response-distribution metrics (POSIX), consistency (ParaRel, NAACL 2025).
+
+\section{Mitigation and Invariance Techniques}
+% Training-time, prompt-level, inference-time; comparison table.
+
+\section{Open Challenges and Future Directions}
+
+\section{Conclusion}
+
+\bibliographystyle{splncs04}
+\bibliography{references}
+\end{document}
